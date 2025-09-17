@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Service Home</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <h1>Order Service</h1>
+
+    <section>
+        <h2>Create Order</h2>
+        <form id="createOrderForm">
+            <label>User ID: <input type="text" id="createUserId" required></label><br>
+            <label>Items (JSON): <textarea id="createOrderItems" rows="3" cols="40" placeholder='[{"productName":"Item1","quantity":2}]'></textarea></label><br>
+            <button type="submit">Create Order</button>
+        </form>
+        <div id="createOrderResult"></div>
+    </section>
+
+    <section>
+        <h2>Get Order By ID</h2>
+        <form id="getOrderForm">
+            <label>Order ID: <input type="number" id="getOrderId" required></label>
+            <button type="submit">Get Order</button>
+        </form>
+        <div id="getOrderResult"></div>
+    </section>
+
+    <section>
+        <h2>Update Order Status</h2>
+        <form id="updateStatusForm">
+            <label>Order ID: <input type="number" id="updateOrderId" required></label><br>
+            <label>New Status: <input type="text" id="newStatus" required></label><br>
+            <label>Comment: <input type="text" id="statusComment"></label><br>
+            <button type="submit">Update Status</button>
+        </form>
+        <div id="updateStatusResult"></div>
+    </section>
+
+    <section>
+        <h2>Cancel Order</h2>
+        <form id="cancelOrderForm">
+            <label>Order ID: <input type="number" id="cancelOrderId" required></label>
+            <button type="submit">Cancel Order</button>
+        </form>
+        <div id="cancelOrderResult"></div>
+    </section>
+
+    <section>
+        <h2>Order Status History</h2>
+        <form id="orderHistoryForm">
+            <label>Order ID: <input type="number" id="historyOrderId" required></label>
+            <button type="submit">Get History</button>
+        </form>
+        <div id="orderHistoryResult"></div>
+    </section>
+
+    <script src="./app.js"></script>
+</body>
+</html>
